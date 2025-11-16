@@ -1,0 +1,13 @@
+installation:
+  version: 6.0.0-alpha.9
+  installDate: '2025-11-16T02:03:53.376Z'
+  lastUpdated: '2025-11-16T02:03:53.376Z'
+modules:
+  - core
+  - bmb
+  - bmm
+  - cis
+ides:
+  - claude-code
+  - cursor
+  - github-copilot
